@@ -1,0 +1,1 @@
+i’m mabel, an nus finance grad building perl health. curious about [robot-use agents](https://web.mit.edu/phillipi/www/writing/robot-use-agents.html) and what it takes to trust ai agents in healthcare.
